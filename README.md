@@ -1,6 +1,6 @@
 # AFTERHOURS
 
-[Live website](https://clankclankclankclank.github.io/afterhours-events/) · [Repository](https://github.com/clankclankclankclank/afterhours-events)
+[Live website](https://harumasa.github.io/afterhours-events/) · [Repository](https://github.com/harumasa/afterhours-events)
 
 A responsive event discovery and registration website built with semantic HTML5, CSS3 and vanilla JavaScript. An editorial ivory-and-orange identity pairs immersive photography with restrained motion.
 
